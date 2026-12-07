@@ -1,0 +1,29 @@
+{
+  "name": "@agent-agents",
+  "version": "1.0.0",
+  "description": "Agent函数包 - 提供决策Agent、专家Agent、工具Agent等",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "lint": "eslint . --ext .ts"
+  },
+  "keywords": [
+    "agent",
+    "decision",
+    "expert",
+    "tool",
+    "orchestration"
+  ],
+  "author": "Multi-Agent System",
+  "license": "MIT",
+  "dependencies": {
+    "@agent-core": "file:../@agent-core"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.0",
+    "jest": "^29.5.0",
+    "typescript": "^5.0.0"
+  }
+}

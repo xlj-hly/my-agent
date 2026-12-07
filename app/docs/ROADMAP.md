@@ -198,10 +198,10 @@
 
 **Week 11: 决策Agent**
 
-- [ ] 实现 DecisionAgent 类
-- [ ] 实现查询分析器
-- [ ] 实现任务规划器
-- [ ] 实现Agent选择器
+- [x] 实现 DecisionAgent 类
+- [x] 实现查询分析器
+- [x] 实现任务规划器
+- [x] 实现Agent选择器
 
 **Week 12: 专家Agent**
 
