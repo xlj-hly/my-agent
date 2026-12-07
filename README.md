@@ -5,16 +5,19 @@
 ## ✨ 功能特性
 
 ### 🤖 智能代理核心
+
 - **ReAct推理循环**：思考→行动→观察的智能决策过程
 - **工具调用系统**：内置工具（时间、计算器、系统信息）+ 外部MCP工具集成
 - **会话记忆管理**：智能上下文维护和历史记录
 - **错误恢复机制**：工具失败时的重试和降级处理
 
 ### 🎯 双模式运行
+
 - **CLI模式**：基于Ink的美观终端界面，流畅的AI对话体验
 - **MCP服务器模式**：作为MCP工具在Cursor等支持MCP的应用中使用
 
 ### 🏗️ 现代化架构
+
 - **分层架构设计**：核心层、服务层、适配器层、工具层、应用层
 - **依赖注入**：松耦合设计，易于测试和扩展
 - **插件化工具系统**：统一接口，支持动态工具注册
@@ -50,7 +53,7 @@ SILICONFLOW_BASE_URL=https://api.siliconflow.cn/v1
 
 # 或者使用OpenAI官方API
 # SILICONFLOW_API_KEY=your_openai_api_key
-# SILICONFLOW_MODEL=gpt-3.5-turbo  
+# SILICONFLOW_MODEL=gpt-3.5-turbo
 # SILICONFLOW_BASE_URL=https://api.openai.com/v1
 ```
 
@@ -73,6 +76,7 @@ npm start -- --name="你的AI助手"
 ```
 
 **CLI功能特点：**
+
 - ✅ 美观的终端界面（基于Ink）
 - ✅ 实时AI对话和工具调用
 - ✅ 自动环境检查和错误提示
@@ -94,7 +98,7 @@ npm run mcp:server
   "mcpServers": {
     "my-agent": {
       "command": "node",
-      "type": "stdio", 
+      "type": "stdio",
       "args": ["path/to/dist/mcp/main.js"]
     }
   }
@@ -102,6 +106,7 @@ npm run mcp:server
 ```
 
 **可用MCP工具：**
+
 - `agent_run`: 运行AI Agent处理复杂任务
 - `agent_reset`: 重置Agent会话
 - `agent_status`: 查看Agent状态
@@ -210,22 +215,26 @@ my-agent/
 ## 🧪 技术栈
 
 ### 核心技术
+
 - **TypeScript**：完整类型安全，现代化开发体验
 - **React**：组件化UI抽象，声明式界面开发
 - **Ink**：终端渲染器，创建美观的CLI界面
 - **esbuild**：高性能构建工具，支持代码分割和压缩
 
 ### AI集成
+
 - **OpenAI兼容API**：支持多种模型提供商
 - **SiliconFlow**：推荐的国内AI服务提供商
 - **LangChain**：AI应用开发框架
 - **Anthropic SDK**：Claude模型集成
 
 ### MCP生态
+
 - **@modelcontextprotocol/sdk**：MCP协议标准实现
 - **外部工具集成**：context7、sequential-thinking等
 
 ### 开发工具
+
 - **meow**：命令行参数解析
 - **dotenv**：环境变量管理
 - **ESLint / Prettier**：代码质量与风格统一
@@ -234,6 +243,7 @@ my-agent/
 ## 🔧 开发脚本
 
 ### 构建和运行
+
 ```bash
 npm run build       # 构建所有组件到dist/
 npm run dev         # 开发模式（监听文件变化）
@@ -243,6 +253,7 @@ npm run mcp:server  # 启动MCP服务器
 ```
 
 ### 代码质量
+
 ```bash
 npm run lint        # ESLint代码检查
 npm run lint:fix    # ESLint自动修复
@@ -252,6 +263,7 @@ npm run type-check  # TypeScript类型检查
 ```
 
 ### 项目管理
+
 ```bash
 npm run prepublishOnly # 发布前自动构建
 ```
@@ -259,17 +271,21 @@ npm run prepublishOnly # 发布前自动构建
 ## 🎯 核心特性说明
 
 ### ReAct推理循环
+
 Agent采用"思考→行动→观察"的推理模式：
+
 1. **思考**：分析用户需求，制定行动计划
 2. **行动**：调用合适的工具执行任务
 3. **观察**：分析工具执行结果，决定下一步行动
 
 ### 工具调用系统
+
 - **内置工具**：时间查询、数学计算、系统信息获取
 - **外部工具**：通过MCP协议集成context7、sequential-thinking等
 - **统一接口**：所有工具遵循ITool接口，支持参数验证和错误处理
 
 ### 智能记忆管理
+
 - **上下文维护**：自动管理对话历史和工具调用记录
 - **容量控制**：智能清理过期消息，保持性能
 - **会话统计**：提供详细的使用统计信息
@@ -277,16 +293,19 @@ Agent采用"思考→行动→观察"的推理模式：
 ## 🚀 扩展开发
 
 ### 添加新工具
+
 1. 继承`BaseTool`类
 2. 实现`execute`方法
 3. 在适配器中注册工具
 
 ### 添加新适配器
+
 1. 实现核心服务的环境特定配置
 2. 注册所需的工具集
 3. 提供环境检查和错误处理
 
 ### MCP工具集成
+
 在`src/mcp/mcp.json`中配置外部MCP服务器连接
 
 ## 📝 许可证
